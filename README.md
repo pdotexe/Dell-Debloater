@@ -9,7 +9,7 @@
 A common issue with production ready Dell shipped with Windows 11 is preinstalled software that consumes high amounts of memory when running as background processes and potentially creates and writes to log files, wasting SSD storage.
 
 
-Dell-Debloater targets common Microsoft store apps, Dell management software, background services sending telemetry data to Microsoft cloud servers, and MSI packages in the Windows registry to remove background processes caused by these applications.
+Dell-Debloater targets common Microsoft store apps, Dell management software, background services sending telemetry data to Microsoft cloud servers, and MSI packages in the Windows registry to remove background processes caused by these applications. It also compresses memory usage by Windows to achieve a lower baseline RAM if not already enabled by the user.
 
 
 

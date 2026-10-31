@@ -79,6 +79,16 @@ function Remediation-Path{
     }
 }   
 
+function Compress-Memory{
+    [CmdLetBinding()]
+    param()
+    if((Get-MMAgent).MemoryCompression -eq $false){
+    Enable-MMAgent -mc
+    Write-Host "Enabled Memory Compression (System wide)"
+    }
+   
+}
+
 function Service-Targets{
     [CmdLetBinding()]
     param()

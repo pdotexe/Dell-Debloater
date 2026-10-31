@@ -53,6 +53,7 @@ function Remove-Packages() {
     Registry-Paths -ErrorAction SilentlyContinue
     Service-Targets -ErrorAction SilentlyContinue
     Remove-Targets -ErrorAction SilentlyContinue
+    Compress-Memory -ErrorAction SilentlyContinue
     }
     catch {
         Write-Error "Processes and items could not be removed $($_.Exception.Message)"
